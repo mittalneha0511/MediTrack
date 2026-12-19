@@ -2,6 +2,8 @@
 
 A single-user clinic console built with Core Java 21. Use fictional data only. Local files contain unencrypted personal information.
 
+This is a submission branch
+
 ## Run
 
 After cloning, follow the [build instructions](docs/Setup_Instructions.md) to compile and create MediTrack.jar with JDK 21. If using the ZIP distribution, the JAR is included. Run these commands from the project root.
