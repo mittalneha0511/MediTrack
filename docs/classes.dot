@@ -1,0 +1,14 @@
+digraph Clinic {
+ rankdir=LR; node [shape=box style="rounded,filled" fillcolor="#e0f5ef" fontname="Helvetica"]; edge [fontname="Helvetica" fontsize=10 color="#356073"];
+ Main -> Clinic;
+ Clinic -> {DoctorService PatientService AppointmentService} [dir=both arrowtail=diamond arrowhead=none];
+ {DoctorService PatientService} -> Directory [arrowhead=empty];
+ Directory -> Searchable [style=dashed arrowhead=empty];
+ Directory -> "DataStore<T>";
+ AppointmentService -> Appointment [label=" manages 0..*"];
+ Appointment -> {Doctor Patient};
+ {Doctor Patient} -> Person [arrowhead=empty];
+ Appointment -> Bill [dir=both arrowtail=diamond arrowhead=none label=" 0..1"];
+ Bill -> Payable [style=dashed arrowhead=empty];
+ Bill -> BillSummary [label=" creates"];
+}
