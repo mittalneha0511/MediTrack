@@ -4,7 +4,7 @@ A single-user clinic console built with Core Java 21. Use fictional data only. L
 
 ## Run
 
-Extract the archive, open a terminal in MediTrack and run these commands with Java 21.
+After cloning, follow the [build instructions](docs/Setup_Instructions.md) to compile and create MediTrack.jar with JDK 21. If using the ZIP distribution, the JAR is included. Run these commands from the project root.
 
     java -jar MediTrack.jar
     java -cp MediTrack.jar com.airtribe.meditrack.test.TestRunner
@@ -33,4 +33,3 @@ Selected output from the demo
 - [JVM report](docs/JVM_Report.md)
 - [Generated JavaDoc](docs/api/index.html)
 
-The included history.bundle holds the source history. Run `git clone history.bundle MediTrack-source` to inspect the branches and commits. The runnable JAR is a distribution build.
